@@ -1,5 +1,3 @@
-# Principiante
-Junior 
 import datetime
 
 def saludo(hora=None):
@@ -13,8 +11,9 @@ def saludo(hora=None):
 nombre = input("¿Cómo te llamas? / Как тебя зовут? ").strip() or "Crack"
 es, ru = saludo()
 ahora = datetime.datetime.now()
+
 print("\n" + "─" * 45)
 print(f"  {es} {nombre}")
 print(f"  {ru} {nombre}")
 print(f"  {ahora:%d/%m/%Y  %H:%M}")
-print("─" * 45)
+print("─" * 45) 
